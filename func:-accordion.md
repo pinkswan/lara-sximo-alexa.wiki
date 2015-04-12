@@ -28,7 +28,11 @@
                         Fusce sodales, dui eget tristique aliquet, ligula 
                         magna dapibus augue'.
               HtmlHelpers::check_list( array(
-                'lists' => array('Mauris dui tellus', 'Rhoncus id venenatis id', 'porta eu metus.') ,
+                'lists' => array(
+                              'Mauris dui tellus', 
+                              'Rhoncus id venenatis id', 
+                              'porta eu metus.'
+                           ) ,
               )) 
               ,
         ),
