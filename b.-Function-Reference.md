@@ -1,7 +1,6 @@
+This function is a method from `HtmlHelpers` class library
+
 - accordion
-- add_code
-- add_script
-- add_style
 - breadcrumb
 - callout
 - carousel
