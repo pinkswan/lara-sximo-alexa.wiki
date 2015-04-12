@@ -30,34 +30,35 @@ make a callout information
 
 ## Image
 
-Callout type "a"
+**Callout type "a"**
 
 ![callout a](http://3.bp.blogspot.com/-Fn5ykzgWRuE/VSpCg0KddrI/AAAAAAAAADI/QG6uAbcm7Nw/s1600/callout-a.jpg)
 
-Callout type "b"
+**Callout type "b"**
 
 ![callout b](http://4.bp.blogspot.com/-t30N09M8hWk/VSpCiMtIoNI/AAAAAAAAADQ/WD714shBUVY/s1600/callout-b.jpg)
 
-Callout type "c"
+**Callout type "c"**
 
 ![callout c](http://1.bp.blogspot.com/-RiKUYBiWuuM/VSpCjBcKMNI/AAAAAAAAADY/BCzEZL0ldJs/s1600/callout-c.jpg)
 
-Callout type "d"
+**Callout type "d"**
 
 ![callout d](http://4.bp.blogspot.com/-IJYQeS36Qts/VSpCljwiePI/AAAAAAAAADg/cN5XK0LzzBU/s1600/callout-d.jpg)
 
-Callout type "e"
+**Callout type "e"**
 
 ![callout e](http://4.bp.blogspot.com/-IJYQeS36Qts/VSpCljwiePI/AAAAAAAAADg/cN5XK0LzzBU/s1600/callout-d.jpg)
 
-Callout type "f"
+**Callout type "f"**
 
 ![callout f](http://4.bp.blogspot.com/-or7x0o-ZOC8/VSpCoMgI2eI/AAAAAAAAADw/QFXb3gg3FhE/s1600/callout-f.jpg)
 
-Callout type "g"
+**Callout type "g"**
 
 ![callout g](http://4.bp.blogspot.com/-58suyTbzheE/VSpq7B07DBI/AAAAAAAAAEY/TNGgwg_PAds/s1600/callout-g.jpg)
 
 ## Link
 
+[Mirror Docs](http://larasximothemealexadoc.blogspot.com/2015/04/func-callout.html)
 
