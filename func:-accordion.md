@@ -78,3 +78,21 @@ to make bootstrap accordion
         ),
       ) ,
     ))
+
+## Image
+
+**Accordion type = "a"**
+- rounded border
+- underline on mouseover
+
+![Accordion type a](http://1.bp.blogspot.com/-UyT7uNbszKo/VSoNwjSfm-I/AAAAAAAAACY/6WJ_0D783tY/s1600/accordion-a.jpg)
+
+**Accordion type = "b"**
+- boxed border
+- hightlighted on mouseover
+
+![Accordion type b](http://1.bp.blogspot.com/-7i2Tox2CB-U/VSoNx8EZrQI/AAAAAAAAACg/_AYr1qJGccU/s1600/accordion-b.jpg)
+
+## Link
+
+[Mirror docs](http://larasximothemealexadoc.blogspot.com/2015/04/func-accordion.html)
