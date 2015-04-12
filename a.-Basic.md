@@ -1,16 +1,16 @@
 Welcome to the lara-sximo-alexa wiki!
 
-# About This
+## About This
 
 Alexa is sximo laravel front page themes / skin with enhanced 
 feature for your need.
 
-## Basic Feature
+### Basic Feature
 - Bootstrap
 - Font Awesome
 - jQuery
 
-## Rich Feature
+### Rich Feature
 - Headline
 - Centered Headline
 - Content Block
@@ -39,25 +39,33 @@ feature for your need.
 - Check List
 - Static Rating
 
-## Sidebar Widget
+### Sidebar Widget
 - Post Block
 - Photo Stream
 - Post Magazine
 
-## Footer Widget
+### Footer Widget
 - Footer Template
 - Footer Link
 - Footer Blog
 
-## Slider
+### Slider
 - Revolution Slider
 - Flexslider
 - Bootstrap Carousel
 
-## Miscellaneous
+### Miscellaneous
 - Parallax Background
 - Black White Color Effect
 
+
+## System Requirement
+
+- Php ver               >= 5.3
+- Laravel ver            = 4.1
+- Sximo for Laravel ver >= 2.9
+
+## Installation
 
 
 
