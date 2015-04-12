@@ -1,3 +1,7 @@
+## Purpose:
+
+to make bootstrap accordion
+
 ## Use:
 
 `HtmlHelpers::accordion( $option )`
