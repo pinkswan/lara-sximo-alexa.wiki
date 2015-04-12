@@ -1,8 +1,8 @@
-## Purpose:
+## Purpose
 
 to make bootstrap accordion
 
-## Use:
+## Use
 
 `HtmlHelpers::accordion( $option )`
 
