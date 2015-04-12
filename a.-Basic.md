@@ -65,7 +65,10 @@ feature for your need.
 - Laravel ver            = 4.1
 - Sximo for Laravel ver >= 2.9
 
-## Installation
 
+## Fresh Installation
+
+0 unpack src.zip file into laravel root
+0 run mysql query 
 
 
