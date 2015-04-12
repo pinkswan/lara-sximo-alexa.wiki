@@ -68,7 +68,8 @@ feature for your need.
 
 ## Fresh Installation
 
-0 unpack src.zip file into laravel root
-0 run mysql query 
+
+1. unpack src.zip file into laravel root
+1. run mysql query 
 
 
