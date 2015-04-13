@@ -1,3 +1,5 @@
+![accordidon](http://4.bp.blogspot.com/-bIYOydIQIL0/VSxXiufzJmI/AAAAAAAAAHQ/1Wg61l4DkYM/s1600/accordion-home.jpg)
+
 ## Purpose
 
 to make bootstrap accordion
