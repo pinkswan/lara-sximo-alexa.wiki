@@ -103,16 +103,16 @@ to make footer client slider
 
 # Image
 
-client_slider_wide "a"
+**client_slider_wide "a"**
 
 ![client slider wide a](http://2.bp.blogspot.com/-D-mtSGE5Omg/VStqyOR3B7I/AAAAAAAAAFw/GmIYhcedsFE/s1600/client_slider-a.jpg)
 
-client_slider_wide "b"
+**client_slider_wide "b"**
 
 ![client slider wide b](http://4.bp.blogspot.com/-yGjAbU7glJ8/VStqyBPVTaI/AAAAAAAAAFs/--5Yf798fmY/s1600/client_slider-b.jpg)
 
 # Link
 
 [Mirror Docs](http://larasximothemealexadoc.blogspot.co.uk/2015/04/func-clientsliderwide.html)
--
+
 
