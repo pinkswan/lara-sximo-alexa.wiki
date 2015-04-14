@@ -1,5 +1,5 @@
 
--
+![carousel a](http://2.bp.blogspot.com/-s4IJ5Y7K8uA/VSzVLHi31WI/AAAAAAAAAKY/WGza26vn2d4/s1600/owl_carousel-a.jpg)
 
 # Purpose
 
@@ -81,9 +81,19 @@ create owl carousel
 
 # Image
 
--
+owl_carousel type "a"
+
+![owl carousel a](http://2.bp.blogspot.com/-s4IJ5Y7K8uA/VSzVLHi31WI/AAAAAAAAAKY/WGza26vn2d4/s1600/owl_carousel-a.jpg)
+
+owl_carousel type "b"
+
+![owl carousel a](http://3.bp.blogspot.com/-ifmUsAhhNis/VSzVR8CLO1I/AAAAAAAAAKg/DTejTv8c1Go/s1600/owl_carousel-b.jpg)
+
+owl_carousel type "d"
+
+![owl carousel a](http://4.bp.blogspot.com/-45L-FMYEAmU/VSzVWyJYq-I/AAAAAAAAAKo/IfZeaBmwnag/s1600/owl_carousel-d.jpg)
+
 
 # Link
 
--
-
+[Mirror Docs](http://larasximothemealexadoc.blogspot.com/2015/04/func-owlcarousel.html)
