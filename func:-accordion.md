@@ -87,13 +87,13 @@ to make bootstrap accordion
 - rounded border
 - underline on mouseover
 
-![Accordion type a](http://1.bp.blogspot.com/-UyT7uNbszKo/VSoNwjSfm-I/AAAAAAAAACY/6WJ_0D783tY/s1600/accordion-a.jpg)
+![Accordion type a](http://1.bp.blogspot.com/-VsuiyD4NKRQ/VSxbgp1ef2I/AAAAAAAAAHg/kEHD8ARHUXs/s1600/accordion-a2.jpg)
 
 **Accordion type = "b"**
 - boxed border
 - hightlighted on mouseover
 
-![Accordion type b](http://1.bp.blogspot.com/-7i2Tox2CB-U/VSoNx8EZrQI/AAAAAAAAACg/_AYr1qJGccU/s1600/accordion-b.jpg)
+![Accordion type b](http://4.bp.blogspot.com/-bIYOydIQIL0/VSxXiufzJmI/AAAAAAAAAHQ/1Wg61l4DkYM/s1600/accordion-home.jpg)
 
 ## Link
 
