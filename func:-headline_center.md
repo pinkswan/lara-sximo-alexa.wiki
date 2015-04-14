@@ -24,7 +24,9 @@ create content headline in center position
     HtmlHelpers::headline_center( array(
       'title' => 'About <span>Alexa</span>' ,
       'type' => 'a' ,
-      'content' => 'Vestibulum porta felis ut dui commodo imperdiet. Morbi volutpat nisl id metus scelerisque rhoncus. Fusce nibh diam, ullamcorper et auctor sit amet, ullamcorper nec nunc.' ,
+      'content' => 'Vestibulum porta felis ut dui commodo imperdiet. Morbi 
+                    volutpat nisl id metus scelerisque rhoncus. Fusce nibh 
+                    diam, ullamcorper et auctor sit amet, ullamcorper nec nunc.' ,
       'wide_content' => 1 ,
     ) ) 
 
