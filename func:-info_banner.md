@@ -24,7 +24,9 @@ make info banner content block
     HtmlHelpers::info_banner( array(
       'title' => 'Our Mission' ,
       'type' => 'light' ,
-      'content' => 'Fusce sodales, dui eget tristique aliquet, ligula magna dapibus augue, in ultricies quam tortor ac lectus. ' ,
+      'content' => 'Fusce sodales, dui eget tristique aliquet, 
+                    ligula magna dapibus augue, in ultricies quam 
+                    tortor ac lectus. ' ,
       'icon' => 'fa fa-star circle-b color-dark ' ,
     ) ) 
 
