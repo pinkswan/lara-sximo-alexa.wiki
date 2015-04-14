@@ -41,5 +41,5 @@ create content headline in center position
 
 # Link
 
--
+[Mirror Docs](http://larasximothemealexadoc.blogspot.com/2015/04/func-headlinecenter.html)
 
