@@ -1,5 +1,5 @@
 
--
+![info banner light](http://2.bp.blogspot.com/-TVTbc-4sNXc/VSyi8wpN09I/AAAAAAAAAJE/bGvCD8Pu5q8/s1600/info_banner-light.jpg)
 
 # Purpose
 
@@ -31,9 +31,15 @@ make info banner content block
 
 # Image
 
--
+**info banner type "dark"**
+
+![info banner dark](http://3.bp.blogspot.com/-EnzMyw3RgTU/VSyi73-icvI/AAAAAAAAAI8/8Sj9pM-RMzw/s1600/info_banner-dark.jpg)
+
+**info banner type "light"**
+
+![info banner light](http://2.bp.blogspot.com/-TVTbc-4sNXc/VSyi8wpN09I/AAAAAAAAAJE/bGvCD8Pu5q8/s1600/info_banner-light.jpg)
 
 # Link
 
--
+[Mirror Docs](http://larasximothemealexadoc.blogspot.com/2015/04/func-infobanner.html)
 
