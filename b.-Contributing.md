@@ -39,4 +39,4 @@ _Pull requests are encouraged!_
 
 # Developing
 
-If you want to take an issue just add a small comment saying you are having a go at something, so we don't get duplication.
+If you want to take an issue or pull request, let us know in issues area.
