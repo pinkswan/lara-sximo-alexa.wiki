@@ -1,5 +1,5 @@
 
--
+![thumb c](http://2.bp.blogspot.com/-cWdLJki04Ik/VS_qKXTIakI/AAAAAAAAAOg/MhArQX37ZNQ/s1600/thumbnail-c.jpg)
 
 # Purpose
 
@@ -75,9 +75,22 @@ make thumbnail
 
 # Image
 
--
+**thumbnail type "zoomer"**
+
+![thumbnail a](http://3.bp.blogspot.com/-a4GZ_30ncl0/VS_qEVI5ZJI/AAAAAAAAAOQ/3GtgIdliCe0/s1600/thumbnail-a.jpg)
+
+**thumbnail type "kenburn"**
+
+![thumbnail b](http://2.bp.blogspot.com/-qW2MLYj4rY8/VS_qIneADHI/AAAAAAAAAOY/NCbT3pe8Lf4/s1600/thumbnail-b.jpg)
+
+**thumbnail type "full-width"**
+
+![thumb c](http://2.bp.blogspot.com/-cWdLJki04Ik/VS_qKXTIakI/AAAAAAAAAOg/MhArQX37ZNQ/s1600/thumbnail-c.jpg)
+
+
+
 
 # Link
 
--
+[Mirror Docs](http://larasximothemealexadoc.blogspot.co.uk/2015/04/func-thumbnail.html)
 
