@@ -60,5 +60,5 @@ create full width testimonial slider
 
 # Link
 
--
+[Mirror Docs](http://larasximothemealexadoc.blogspot.co.uk/2015/04/func-testimonialsliderwide.html)
 
