@@ -41,7 +41,37 @@ make thumbnail
 
 # Example
 
-
+    HtmlHelpers::thumbnail( array(
+      'lists' => array(
+        array(
+          'title' => 'Business Opportunities' ,
+          'image' => asset('sximo/pages/images/maina1.jpg') ,
+          'content' => 'Morbi dapibus elit lacus. Proin rhoncus 
+                        laoreet lectus, eu vulputate diam 
+                        venenatis eu. Donec ut placerat risus. 
+                        Quisque in tortor eros, non feugiat dui. ' ,
+          'link' => '#' ,
+        ),
+        array(
+          'title' => 'Engage Customers With Alexa' ,
+          'image' => asset('sximo/pages/images/maina4.jpg') ,
+          'content' => 'Morbi dapibus elit lacus. Proin rhoncus 
+                        laoreet lectus, eu vulputate diam 
+                        venenatis eu. Donec ut placerat risus. 
+                        Quisque in tortor eros, non feugiat dui. ' ,
+          'link' => '#' ,
+        ),
+        array(
+          'title' => 'Empower People, HCM' ,
+          'image' => asset('sximo/pages/images/maina11.jpg') ,
+          'content' => 'Morbi dapibus elit lacus. Proin rhoncus 
+                        laoreet lectus, eu vulputate diam 
+                        venenatis eu. Donec ut placerat risus. 
+                        Quisque in tortor eros, non feugiat dui. ' ,
+          'link' => '#' ,
+        ),
+      ),
+    ) ) 
 
 # Image
 
